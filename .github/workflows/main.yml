@@ -24,10 +24,10 @@ jobs:
           $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "ndk;26.3.11579264" "cmake;3.22.1"
 
       - name: Generate Gradle Wrapper & Build Debug APK
-     run: |
-       gradle wrapper --gradle-version 8.7
-       chmod +x gradlew
-       ./gradlew assembleDebug --stacktrace --info
+        run: |
+          gradle wrapper --gradle-version 8.7
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace --info
 
       - name: Upload MIX SORA APK Artifact
         uses: actions/upload-artifact@v4
